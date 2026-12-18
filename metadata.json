@@ -1,0 +1,6 @@
+{
+  "name": "Namma Canteen",
+  "description": "University canteen pre-ordering, live token queue, and operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

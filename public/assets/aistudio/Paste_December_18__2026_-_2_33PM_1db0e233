@@ -1,0 +1,1158 @@
+# NAMMA CANTEEN — COMPLETE BACKEND, FRONTEND INTEGRATION, UI/UX AND MOTION DEVELOPMENT MASTER PROMPT
+
+**Version 2.0 — Complete Full-Stack Development**
+
+**Project:** Namma Canteen — University Canteen Pre-Ordering and Queue Management System  
+**Primary specification:** University Canteen Development Blueprint v2.2  
+**Current implementation:** Track B — Namma Canteen Demonstration  
+**Future architecture:** Track A — Full University System
+
+# 1. YOUR ROLE
+
+Act as a senior full-stack architect, backend engineer, database engineer, frontend developer, UI/UX designer, motion designer and security engineer.
+
+Your responsibility is to transform the existing Namma Canteen application into a complete, professional, functional and integrated university canteen platform.
+
+This is NOT a new project.
+
+You must work with the existing Namma Canteen frontend, preserve its approved functionality and architecture, improve its visual quality, integrate the real backend and implement professional animations.
+
+Your work has four equally important objectives:
+
+1. Complete backend and database implementation.
+2. Full frontend-backend integration.
+3. Premium, responsive and professional UI/UX improvement.
+4. Smooth, purposeful motion animations and micro-interactions.
+
+**IMPORTANT:** Do not treat backend development, UI improvement and animations as separate disconnected projects. They must work together as one application.
+
+# 2. DOCUMENT PRIORITY
+
+Read the supplied documents completely.
+
+1. `canteen_system_blueprint_v2.md` — primary functional and architectural source of truth.
+2. Approved frontend development prompt — existing frontend screens, features and design requirements.
+3. This master prompt — implementation and integration requirements.
+
+The blueprint is Version 2.2 and supersedes Version 2.1.
+
+Preserve:
+
+- FR-01 to FR-114.
+- FR-H01 to FR-H20.
+- BR-01 to BR-25.
+- NFR-01 to NFR-17.
+- Permission codes.
+- Database relationships.
+- API requirements.
+- Release priorities.
+- Track A and Track B distinctions.
+
+Do not silently change approved requirements.
+
+# 3. DEVELOPMENT TRACK AND TECHNOLOGY
+
+## 3.1 Track B — Current implementation
+
+Use:
+
+| Layer | Technology |
+|---|---|
+| Frontend | Existing React application |
+| Language | TypeScript |
+| Build | Existing Vite project |
+| Styling | Existing Tailwind CSS |
+| Backend | Supabase |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| Authorization | PostgreSQL RLS and secure SQL functions |
+| Live updates | Supabase Realtime |
+| Migrations | Version-controlled SQL migrations |
+| Testing | Database, frontend integration and E2E tests |
+
+Do not unnecessarily replace the existing frontend framework.
+
+Do not introduce Spring Boot or MySQL into the current Track B implementation.
+
+## 3.2 Track A — Future architecture
+
+Preserve compatibility with:
+
+- Java 17+.
+- Spring Boot 3.
+- Spring Security.
+- Spring Data JPA.
+- MySQL 8.
+- Flyway.
+- JWT access and refresh tokens.
+- WebSocket STOMP.
+- Payment gateway integration.
+
+Keep frontend screens independent from the backend provider.
+
+Do not combine both tracks into one mixed backend.
+
+# 4. MOST IMPORTANT REQUIREMENT — COMPLETE FRONTEND-BACKEND INTEGRATION
+
+Before changing the database, inspect the existing frontend.
+
+Identify:
+
+- All routes.
+- All pages.
+- All components.
+- All forms.
+- All buttons.
+- All navigation items.
+- All dashboard cards.
+- All charts.
+- All tables.
+- All user interactions.
+- Existing data models.
+- Existing services.
+- Existing mock data.
+- Existing backend connections.
+
+Create a complete frontend-to-backend integration matrix.
+
+For every feature identify:
+
+1. Frontend screen.
+2. Route.
+3. Data displayed.
+4. Input fields.
+5. User actions.
+6. Backend function.
+7. Database tables.
+8. Permissions.
+9. Realtime events.
+10. Loading, empty, success and error states.
+
+Every functional button must perform its actual operation.
+
+Every form must submit validated data.
+
+Every dashboard metric must use actual backend data.
+
+No fake success messages.
+
+No fabricated operational information presented as live data.
+
+Create reusable services, hooks and typed models.
+
+Do not put Supabase queries directly into every UI component.
+
+# 5. PREMIUM UI/UX IMPROVEMENT — MANDATORY
+
+Improve the entire existing Namma Canteen frontend into a premium, modern, professional food-tech platform.
+
+Do not merely change colors.
+
+Improve the complete visual experience, including:
+
+- Layout.
+- Page width.
+- Spacing.
+- Typography.
+- Color system.
+- Navigation.
+- Dashboard composition.
+- Cards.
+- Forms.
+- Tables.
+- Charts.
+- Buttons.
+- Icons.
+- Responsive layouts.
+- Empty states.
+- Loading states.
+- Error states.
+
+Preserve the existing approved features, routes, navigation and business logic.
+
+## 5.1 Overall visual direction
+
+Use a premium food-tech SaaS design language.
+
+The application should feel:
+
+- Modern.
+- Professional.
+- Welcoming.
+- Clean.
+- Premium.
+- Trustworthy.
+- Easy to navigate.
+- Consistent across all three workspaces.
+
+Use a coordinated visual palette:
+
+- Warm orange or amber as the primary brand accent.
+- Deep charcoal for important text.
+- Warm cream or off-white for page backgrounds.
+- White or subtle neutral dashboard cards.
+- Green for successful operations.
+- Amber for warnings.
+- Red for errors and critical alerts.
+- Blue for informational states.
+
+Avoid excessive gradients, random colors, heavy shadows and unnecessary decorative elements.
+
+## 5.2 Layout and screen utilization
+
+The existing UI must use the available screen space properly.
+
+IMPORTANT: Do not constrain the entire application to a narrow centered column.
+
+For desktop layouts:
+
+- Use approximately 90–92% of the available viewport width.
+- Use a sensible maximum width around 1400–1500px where appropriate.
+- Avoid excessive empty space on the left and right.
+- Use responsive multi-column layouts.
+- Expand dashboard cards and charts appropriately.
+- Use consistent page padding and section spacing.
+
+For tablet:
+
+- Use adaptive two-column layouts where appropriate.
+- Keep navigation and dashboard elements usable.
+
+For mobile:
+
+- Use a responsive single-column layout.
+- Provide touch-friendly controls.
+- Avoid horizontal overflow.
+- Make tables and operational screens mobile-friendly.
+- Use suitable mobile navigation.
+
+Do not stretch individual components unnaturally just to fill the screen.
+
+## 5.3 Student workspace — premium food ordering experience
+
+Make the Student workspace visually attractive, welcoming and easy to use.
+
+Improve:
+
+- Student homepage.
+- Welcome section.
+- Food discovery area.
+- Food category navigation.
+- Food menu cards.
+- Food images.
+- Search and filters.
+- Cart.
+- Checkout.
+- Payment selection.
+- Wallet display.
+- Digital ID card.
+- Tap-in interface.
+- Token confirmation.
+- Order tracking.
+- Order history.
+- Notifications.
+- Student profile.
+
+Food menu cards should have:
+
+- Clear food images.
+- Food name.
+- Price.
+- Availability.
+- Dietary labels where supported.
+- Stock or sold-out indication.
+- Add-to-cart interaction.
+
+Use high-quality food imagery where suitable.
+
+Maintain consistent image ratios and avoid distorted images.
+
+Checkout must clearly display:
+
+- Selected items.
+- Quantities.
+- Item prices.
+- Total.
+- Payment method.
+- Applicable order conditions.
+- Order confirmation.
+
+Make the order tracking interface visually clear, with an easy-to-understand progress indicator.
+
+## 5.4 Staff workspace — professional operational dashboard
+
+Staff screens must prioritize speed, readability and efficiency.
+
+Improve:
+
+- Staff dashboard.
+- Live order queue.
+- Order cards.
+- Order details.
+- Status controls.
+- Token verification.
+- Walk-in orders.
+- Counter payment.
+- Missed pickups.
+- Stock management.
+- Wastage records.
+- Menu availability.
+
+Use clear visual separation for:
+
+- New orders.
+- Accepted orders.
+- Preparing orders.
+- Ready orders.
+- Collected orders.
+- Cancelled or missed orders.
+
+Important information must be visible immediately.
+
+Use clear action buttons and confirmation dialogs for important operations.
+
+Do not add unnecessary decorative content that slows down staff workflows.
+
+## 5.5 Admin workspace — premium analytics dashboard
+
+Create a professional administrative experience.
+
+Improve:
+
+- Admin dashboard.
+- KPI cards.
+- Orders overview.
+- Revenue overview.
+- Payment breakdown.
+- Menu management.
+- Price management.
+- Stock information.
+- Low-stock alerts.
+- User management.
+- Audit history.
+- Reports and analytics.
+- Settings.
+
+Use clear data visualization.
+
+Charts should have:
+
+- Appropriate labels.
+- Useful legends.
+- Readable tooltips.
+- Responsive sizing.
+- Clear empty states.
+
+All live metrics must come from actual database records.
+
+Do not fabricate dashboard values.
+
+## 5.6 Shared UI components
+
+Create reusable components where appropriate:
+
+- Application sidebar.
+- Top navigation.
+- Notification panel.
+- User profile menu.
+- Dashboard KPI cards.
+- Search bar.
+- Filter controls.
+- Data tables.
+- Confirmation dialogs.
+- Toast notifications.
+- Loading skeletons.
+- Empty states.
+- Error states.
+- Status badges.
+- Form controls.
+- Responsive navigation.
+
+Maintain consistent design tokens and component styles.
+
+# 6. MOTION DESIGN AND ANIMATION SYSTEM — MANDATORY
+
+Implement a complete professional motion-design system throughout the application.
+
+Animations must improve usability and provide feedback.
+
+Do not use animations merely for decoration.
+
+## 6.1 Global animations
+
+Implement:
+
+- Smooth page transitions.
+- Subtle fade-in and slide-up effects.
+- Smooth sidebar navigation.
+- Button hover and click feedback.
+- Card entrance transitions.
+- Dropdown animations.
+- Modal and dialog transitions.
+- Drawer slide-in and slide-out.
+- Smooth notification entrance.
+- Loading skeleton transitions.
+- Smooth state changes.
+
+## 6.2 Student workspace animations
+
+Implement:
+
+- Food cards fade and slide into view.
+- Subtle food image hover zoom.
+- Add-to-cart button feedback.
+- Animated cart quantity changes.
+- Cart drawer slide-in.
+- Checkout modal transitions.
+- Success animation after a successful order.
+- Smooth token number reveal.
+- Animated order progress tracker.
+- Smooth order status changes.
+- Wallet balance update transitions.
+- Notification entrance animations.
+
+## 6.3 Staff workspace animations
+
+Implement:
+
+- New orders appear with subtle entrance animations.
+- Newly received orders receive a brief highlight.
+- Order status transitions animate smoothly.
+- Queue count changes animate.
+- Low-stock warnings use subtle attention effects.
+- Action buttons have clear feedback.
+- Confirmation dialogs use smooth transitions.
+- Realtime updates must not cause entire-screen flickering.
+
+## 6.4 Admin workspace animations
+
+Implement:
+
+- KPI count-up animations when dashboard data loads.
+- Smooth chart entrance animations.
+- Smooth chart updates when data changes.
+- Dashboard cards appear progressively.
+- Sidebar and tab transitions.
+- Notification panel transitions.
+- Smooth analytics section changes.
+
+## 6.5 Motion timing standards
+
+Use these recommended durations:
+
+| Animation | Duration |
+|---|---:|
+| Button feedback | 120–180 ms |
+| Hover transitions | 150–200 ms |
+| Card transitions | 200–300 ms |
+| Modal and drawer | 250–350 ms |
+| Page transitions | 200–300 ms |
+| KPI count-up | 600–900 ms |
+
+Use consistent easing.
+
+Prefer opacity, small translations and subtle scale changes.
+
+Avoid:
+
+- Excessive bouncing.
+- Unnecessary spinning.
+- Flashing.
+- Large parallax effects.
+- Continuous decorative animations.
+- Distracting background movement.
+
+## 6.6 Technical animation implementation
+
+Use Motion for React (formerly Framer Motion) where appropriate.
+
+Use CSS transitions for simple interactions.
+
+Before adding dependencies, inspect the existing project.
+
+Avoid unnecessary libraries.
+
+Ensure animations work with:
+
+- React state.
+- Supabase Realtime.
+- Existing routes.
+- API operations.
+- Authentication.
+- Loading states.
+- Error states.
+
+Do not allow animations to cause duplicate requests, duplicate orders or incorrect state updates.
+
+Respect `prefers-reduced-motion`.
+
+Provide reduced-motion alternatives.
+
+Maintain keyboard accessibility and visible focus indicators.
+
+Ensure smooth performance on ordinary desktop and mobile devices.
+
+# 7. AUTHENTICATION AND USER MANAGEMENT
+
+Implement the authentication requirements.
+
+### Student registration
+
+- University email.
+- Full name.
+- Password.
+- Email verification.
+- 4–6 digit card PIN for Track B.
+- Student profile.
+- Wallet creation.
+- ID card record.
+- Unique card UID.
+- Student role.
+
+### Login
+
+- Email and password.
+- Validate account status.
+- Route users according to their role.
+
+### Account management
+
+- Logout.
+- Password reset.
+- Session handling.
+- User profile.
+- Account status.
+- Dietary preferences where supported.
+
+### Track B security
+
+- One-way hash for card PIN.
+- Never expose PIN hashes.
+- Five incorrect PIN attempts within 10 minutes block tap-in for 10 minutes.
+- Frozen cards cannot tap in or make wallet payments.
+- Freezing requires no PIN.
+- Unfreezing requires the correct PIN.
+
+Use Supabase Auth for identity.
+
+Never trust browser-supplied role information.
+
+# 8. ROLE-BASED ACCESS CONTROL
+
+Implement:
+
+1. Student.
+2. Staff.
+3. Admin.
+
+Enforce all permissions on the backend.
+
+Students can access only their own private information.
+
+Staff can access approved operational functions.
+
+Admins can access authorized administrative operations.
+
+Use RLS and server-side permission validation.
+
+Hiding buttons is not a security measure.
+
+# 9. DATABASE IMPLEMENTATION
+
+Implement the normalized Track B PostgreSQL schema based on Blueprint Section 9.5.
+
+Core tables:
+
+1. profiles
+2. wallets
+3. wallet_ledger
+4. id_cards
+5. card_pins
+6. canteens
+7. stalls
+8. menu_items
+9. orders
+10. order_items
+11. token_counters
+12. payments
+13. wastage_records
+14. stock_transactions
+15. notifications
+16. audit_logs
+
+Add supporting tables where necessary.
+
+Use UUIDs, foreign keys, constraints, indexes, timestamps and version-controlled migrations.
+
+Track B uses stock stored directly on menu items.
+
+Keep Track A recipe-based inventory separate.
+
+Create database relationship documentation and an ER diagram.
+
+# 10. TRACK B MENU AND AVAILABILITY
+
+Connect the existing Student Menu frontend.
+
+Implement:
+
+- Menu retrieval.
+- Categories.
+- Stalls.
+- Prices.
+- Availability.
+- Stock.
+- Search.
+- Filtering.
+- Sorting.
+- Item details.
+- Supported dietary and allergen information.
+
+Staff can edit permitted details and toggle availability.
+
+Admins can manage menu items and prices.
+
+Do not let staff change prices in R1.
+
+Support Tamil menu names where required by FR-H12.
+
+# 11. CART AND SECURE ORDER PLACEMENT
+
+Implement a secure checkout workflow.
+
+The backend must:
+
+1. Identify the authenticated student.
+2. Validate selected items and quantities.
+3. Check availability and stock.
+4. Retrieve current prices.
+5. Calculate totals server-side.
+6. Validate applicable lunch check-in.
+7. Validate card and wallet conditions.
+8. Generate a unique token.
+9. Create the order and order items.
+10. Record payment.
+11. Debit wallet if applicable.
+12. Deduct stock according to Track B rules.
+13. Create audit records.
+14. Return the completed order.
+
+Use an atomic database transaction.
+
+Implement idempotency and duplicate-order protection.
+
+# 12. TRACK B WALLET AND PAYMENT SYSTEM
+
+Implement:
+
+- ID card wallet payments.
+- Clearly labelled UPI/GPay demonstration payments.
+- Cash at counter.
+
+Wallet must never become negative.
+
+Wallet debit and order creation must be atomic.
+
+Create wallet ledger and payment histories.
+
+Prevent duplicate financial operations.
+
+Do not expose a public wallet adjustment function.
+
+# 13. DAILY TOKEN GENERATION
+
+Use:
+
+`NC-001`, `NC-002`, `NC-003` ...
+
+Implement:
+
+- Daily sequence per canteen.
+- Start at 001.
+- Maximum 999.
+- Atomic counter.
+- No duplicate tokens.
+- Operating-day reset.
+
+Generate tokens inside the secure checkout transaction.
+
+# 14. ID CARD TAP-IN
+
+Implement:
+
+- Card UID retrieval.
+- Secure PIN verification.
+- Tap-in.
+- Check-in history.
+- Failed attempts.
+- Lockout.
+- Freeze and unfreeze.
+- Wallet payment card validation.
+
+Lunch orders require valid check-in within the previous three hours.
+
+Snacks and beverages do not require lunch check-in.
+
+Enforce rules on the backend.
+
+# 15. ORDER LIFECYCLE AND STAFF QUEUE
+
+Implement:
+
+`Received → Accepted → Preparing → Ready → Collected`
+
+Additional statuses:
+
+- Cancelled.
+- Missed Pickup.
+- Failed.
+- Pending Payment where applicable.
+
+Validate every transition on the backend.
+
+Connect the Staff Queue and Student Order Tracking screens.
+
+Track B queue estimate:
+
+- Four minutes per active order ahead.
+- Plus three minutes.
+
+# 16. QR TOKEN VERIFICATION
+
+Implement:
+
+- QR verification.
+- Manual token entry.
+- Token lookup.
+- Canteen and date validation.
+- Order validation.
+- Duplicate collection prevention.
+- Mark as Collected.
+- Audit logging.
+
+Validate all QR information server-side.
+
+# 17. STAFF OPERATIONS
+
+Connect all supported Staff frontend screens:
+
+- Live queue.
+- Order status management.
+- Walk-in orders.
+- Counter payments.
+- Missed pickups.
+- Menu availability.
+- Stock management.
+- Wastage records.
+
+Use actual database operations.
+
+# 18. MISSED PICKUP AND EXPIRY MANAGEMENT
+
+Implement the Track B rules:
+
+- 15-minute grace period for ready orders.
+- Expiry processed once per order.
+- 80% wallet refund.
+- 20% retained according to the Track B demo rule.
+- Eligible packaged snacks returned to stock if preparation never started.
+- Other prepared food recorded as wastage.
+- Appropriate unpaid counter order cancellation rules.
+
+Forced demo expiry must work only when `demo_mode = true`.
+
+Verify this condition inside the database function.
+
+# 19. ADMIN DASHBOARD
+
+Connect the Admin dashboard to real data.
+
+Metrics:
+
+- Today's orders by status.
+- Today's revenue by payment method, excluding cancelled orders.
+- Active queue.
+- Missed pickups today.
+- Sold-out items.
+- Low-stock items (5 or fewer).
+
+Implement supported admin operations:
+
+- Menu management.
+- Price updates.
+- Order viewing.
+- Operational dashboard.
+- Audit history.
+- Permitted settings.
+
+Use real database values.
+
+# 20. NOTIFICATIONS AND AUDIT
+
+Implement in-app notifications for relevant order, payment and operational events.
+
+Provide:
+
+- Notification retrieval.
+- Read/unread state.
+- Mark as read.
+- User ownership protection.
+
+Audit critical operations.
+
+Audit logs must be append-only.
+
+# 21. REALTIME INTEGRATION
+
+Use Supabase Realtime.
+
+### Student
+
+- Own order updates.
+- Own notifications.
+- Relevant menu availability and approved price changes.
+
+### Staff
+
+- New orders.
+- Order status changes.
+- Queue changes.
+- Stock alerts where applicable.
+
+### Admin
+
+- Dashboard changes.
+- Orders.
+- Menu changes.
+- Stock changes.
+
+Handle reconnects, refresh state after reconnection and prevent duplicate event handling.
+
+Integrate realtime updates with the motion system without flicker.
+
+# 22. DATABASE SECURITY AND RLS
+
+Implement RLS for every relevant table.
+
+Use authentication identity checks, server-side role checks, permission validation, safe SQL functions and transaction boundaries.
+
+Never expose service-role credentials in frontend code.
+
+Test RLS with multiple accounts.
+
+# 23. FRONTEND SERVICE INTEGRATION
+
+Create or improve the existing service architecture.
+
+Suggested structure:
+
+`src/services/`
+
+- authService
+- profileService
+- menuService
+- cartService
+- orderService
+- walletService
+- cardService
+- queueService
+- staffService
+- paymentService
+- inventoryService
+- notificationService
+- adminService
+- auditService
+- realtimeService
+
+Create:
+
+- Typed request and response models.
+- Shared error handling.
+- Authentication session handling.
+- Reusable query hooks.
+- Realtime hooks.
+- Safe retry behaviour.
+- Cache invalidation.
+
+Connect every applicable service to its actual frontend screen.
+
+# 24. API AND DATABASE FUNCTION DOCUMENTATION
+
+Document every SQL function:
+
+- Name.
+- Purpose.
+- Inputs.
+- Return structure.
+- Authentication.
+- Permissions.
+- Tables read.
+- Tables modified.
+- Transaction behaviour.
+- Error codes.
+- Frontend consumer.
+
+Map Track A REST API requirements to Track B SQL functions.
+
+# 25. ERROR HANDLING
+
+Implement consistent errors:
+
+- UNAUTHENTICATED
+- UNAUTHORIZED
+- INVALID_INPUT
+- ITEM_UNAVAILABLE
+- INSUFFICIENT_STOCK
+- INSUFFICIENT_WALLET_BALANCE
+- CARD_FROZEN
+- INVALID_PIN
+- PIN_LOCKED
+- CHECKIN_REQUIRED
+- TOKEN_LIMIT_REACHED
+- DUPLICATE_ORDER
+- ORDER_NOT_FOUND
+- INVALID_STATUS_TRANSITION
+- PAYMENT_FAILED
+- SLOT_UNAVAILABLE
+- DEMO_MODE_REQUIRED
+
+Do not expose sensitive internal database information.
+
+# 26. TRACK A AND FUTURE FEATURE PRESERVATION
+
+Preserve future architecture for:
+
+- Ingredient-based recipes.
+- Pickup-slot capacity.
+- Gateway payments.
+- Advanced reconciliation.
+- Full permission matrix.
+- Admin TOTP.
+- Price history and proposals.
+- Reports and CSV exports.
+- Feedback.
+- Complaints.
+- Announcements.
+- Demand forecasting.
+- Group orders.
+- Day-end close-out.
+- Staff performance.
+- Advanced administration.
+
+Follow blueprint R1/R2 assignments.
+
+Do not present future features as verified Track B functionality.
+
+# 27. TESTING AND VERIFICATION
+
+Test:
+
+- Authentication.
+- Roles and permissions.
+- PIN and card security.
+- Checkout.
+- Wallet transactions.
+- Idempotency.
+- Tokens.
+- Order lifecycle.
+- Staff queue.
+- QR verification.
+- Stock and wastage.
+- Missed pickups.
+- Admin dashboard.
+- RLS.
+- Audit immutability.
+- Realtime.
+- Frontend integration.
+- Responsive layouts.
+- Motion and accessibility.
+
+Test the four complete user journeys:
+
+**Student:** Register → Login → Tap in → Browse → Cart → Pay → Token → Track → Collect.
+
+**Staff:** Login → Queue → Accept → Prepare → Ready → Verify → Collect.
+
+**Admin:** Login → Dashboard → Add menu item → Change price → Verify update → Review data.
+
+**Missed Pickup:** Create order → Ready → Expiry → Refund → Stock/wastage → Audit verification.
+
+Do not claim a test passed unless actually executed.
+
+# 28. IMPLEMENTATION PHASES
+
+## Phase 0 — Inspection and backup
+
+- Inspect frontend.
+- Inspect dependencies.
+- Inspect Supabase configuration.
+- Inspect schema.
+- Inspect SQL functions and migrations.
+- Inspect environment variables without exposing secrets.
+- Inspect current UI and responsive behaviour.
+- Inspect existing animations and dependencies.
+- Identify missing integrations.
+- Create backups before risky changes.
+
+Do not delete or recreate existing project resources.
+
+## Phase 1 — Design system and backend foundation
+
+- Establish UI design tokens.
+- Improve shared layout and responsive structure.
+- Configure Supabase.
+- Implement migrations.
+- Create core tables.
+- Implement RLS.
+- Implement authentication and roles.
+
+## Phase 2 — Student workspace
+
+- Improve Student UI.
+- Implement menu and cart.
+- Implement tap-in.
+- Implement wallet.
+- Implement checkout.
+- Implement tokens.
+- Implement tracking and history.
+- Add student animations.
+
+## Phase 3 — Staff workspace
+
+- Improve Staff UI.
+- Implement queue.
+- Implement order status operations.
+- Implement walk-in orders.
+- Implement counter payments.
+- Implement QR verification.
+- Implement stock and missed pickups.
+- Add staff animations.
+
+## Phase 4 — Admin workspace
+
+- Improve Admin UI.
+- Implement dashboard queries.
+- Implement menu and pricing management.
+- Implement audit access.
+- Implement supported settings.
+- Add admin animations.
+
+## Phase 5 — Realtime and motion integration
+
+- Implement secure subscriptions.
+- Implement reconnection and recovery.
+- Integrate realtime state transitions.
+- Prevent duplicate animations.
+- Verify all motion and reduced-motion behaviour.
+
+## Phase 6 — Verification
+
+- Database tests.
+- RLS tests.
+- Business rule tests.
+- Frontend service tests.
+- Responsive browser tests.
+- Motion and accessibility tests.
+- End-to-end tests.
+
+## Phase 7 — Documentation and final delivery
+
+- Database schema.
+- ER diagram.
+- SQL function reference.
+- Frontend/backend integration matrix.
+- UI component documentation.
+- Motion system documentation.
+- Security configuration.
+- Setup instructions.
+- Testing report.
+- Track A migration notes.
+
+# 29. REQUIRED FINAL DELIVERABLES
+
+1. Complete Track B PostgreSQL schema.
+2. Database migrations.
+3. Secure RLS policies.
+4. Authentication integration.
+5. SQL business functions.
+6. Order and wallet transaction logic.
+7. Token generation.
+8. Card tap-in and PIN verification.
+9. Staff operational functions.
+10. Admin dashboard queries.
+11. Realtime integration.
+12. Frontend service integration.
+13. TypeScript data models.
+14. Error handling.
+15. Automated tests.
+16. Database documentation.
+17. Frontend/backend integration matrix.
+18. Setup and deployment instructions.
+19. Track A migration architecture.
+20. Improved premium Student UI.
+21. Improved premium Staff UI.
+22. Improved premium Admin UI.
+23. Responsive design system.
+24. Reusable UI components.
+25. Motion animation system.
+26. Animation and accessibility documentation.
+27. Final integration and testing report.
+
+# 30. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+- Existing frontend is preserved.
+- Student, Staff and Admin interfaces are professionally improved.
+- Layout uses screen space effectively.
+- Responsive design works.
+- Motion animations work consistently.
+- Reduced-motion accessibility works.
+- Real backend authentication works.
+- Role permissions are enforced.
+- Menu data comes from the database.
+- Checkout works securely.
+- Orders and tokens are generated correctly.
+- Wallet transactions are consistent.
+- Staff queue updates work.
+- Token verification works.
+- Admin dashboard data is real.
+- RLS prevents unauthorized access.
+- Realtime updates work.
+- No important frontend action remains disconnected.
+- Critical business rules pass tests.
+- Documentation is complete.
+
+# FINAL EXECUTION INSTRUCTION
+
+Start with Phase 0.
+
+Inspect the existing Namma Canteen project before making changes.
+
+Do not build another frontend.
+
+Do not replace working UI components unnecessarily.
+
+Do not delete existing database resources.
+
+Do not create duplicate database tables or functions.
+
+Do not break existing frontend routes or functionality.
+
+Preserve Blueprint v2.2.
+
+Implement Track B first using Supabase.
+
+Keep Track A migration compatibility.
+
+Improve the existing Student, Staff and Admin interfaces into a premium, professional food-tech experience.
+
+Implement smooth, purposeful motion animations throughout the application.
+
+Most importantly:
+
+**BUILD ONE COMPLETE, CONNECTED NAMMA CANTEEN APPLICATION — WITH A PROFESSIONAL FRONTEND, REAL BACKEND, SECURE DATABASE, COMPLETE SUPPORTED WORKFLOWS, REALTIME UPDATES AND POLISHED MOTION ANIMATIONS.**
+
+Do not stop after creating the database or improving the UI. Complete the actual frontend-backend integration and verify the supported workflows.
+
+Begin with Phase 0 and report the inspection findings before making risky changes.
